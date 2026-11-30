@@ -26,3 +26,12 @@
 ### Directions
 1. Bring water to a boil, then using a spider add eggs.
 2. Cook 7 minutes for perfect dipping eggs.
+
+## ATK Baked Eggs for Sandwiches
+
+* 4 sandwiches
+* 8 eggs
+* 1/4 tsp salt
+* 2/3 cup water
+* Spray an 8x8 metal pan and add eggs.  Add 1 1/2 cups of water to a water bath and bake at 300 degrees for 35 - 40 minutes, rotating half way through.
+* Cool for 10 minutes before inverting - cut into quarters.
