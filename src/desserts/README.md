@@ -7,6 +7,7 @@
 - [Blueberry Mug Cake](blueberry_mug_cake.md)
 - [Butter Tart Pie](buttertart_pie.md)
 - [Caramel Apple Crisp](caramel_apple_crisp.md)
+- [Carrot Cake Cookies](carrot_cake_cookies.md)
 - [Cheesecake in a Jar](cheesecake.md)
 - [Chocolate Chip Cookies](chocolate_chip_cookies.md)
 - [Chocolate Pudding](chocolate_pudding.md)

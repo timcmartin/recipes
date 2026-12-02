@@ -82,6 +82,7 @@
   - [Blueberry Mug Cake](desserts/blueberry_mug_cake.md)
   - [Butter Tart Pie](desserts/buttertart_pie.md)
   - [Caramel Apple Crisp](desserts/caramel_apple_crisp.md)
+  - [Carrot Cake Cookies](desserts/carrot_cake_cookies.md)
   - [Cheesecake in a Jar](desserts/cheesecake.md)
   - [Chocolate Chip Cookies](desserts/chocolate_chip_cookies.md)
   - [Chocolate Pudding](desserts/chocolate_pudding.md)
