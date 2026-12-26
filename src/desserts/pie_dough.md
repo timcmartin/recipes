@@ -3,13 +3,15 @@
 ## Martha Stewart Recipe
 
 ### Ingredients
-* 2 1/2 Cups of Flour
-* 1 tsp Salt
-* 1 tsp Sugar
-* 1 Cup of Frozen, Unsalted Butter
-* 1/4 - 1 Cup of Ice Water - just enough to bring the dough together.
+
+- 2 1/2 Cups of Flour
+- 1 tsp Salt
+- 1 tsp Sugar
+- 1 Cup of Frozen, Unsalted Butter
+- 1/4 - 1 Cup of Ice Water - just enough to bring the dough together.
 
 ### Directions
+
 1. Combine flour, salt, and sugar in the bowl of a food processor and pulse to combine.
 2. Add butter chunks and process until it resembles coarse meal - 15 seconds or more.
 3. With the machine running, add enough ice water until the dough holds together
@@ -17,15 +19,19 @@
 
 ## ATK All Butter Crust
 
+> Christmas 2026: Turned out great. Divided one slightly larger than the other.
+
 ### Ingredients
-* 3 Tbs Sour Cream
-* 1/3 cup ice water
-* 2 1/2 cups of all purpose flour
-* 1 Tbs sugar
-* 1 tsp salt
-* 2 sticks of unsalted butter cut into 1/4 inch pieces, and frozen for 15 minutes.
+
+- 3 Tbs Sour Cream
+- 1/3 cup ice water
+- 2 1/2 cups of all purpose flour
+- 1 Tbs sugar
+- 1 tsp salt
+- 2 sticks of unsalted butter cut into 1/4 inch pieces, and frozen for 15 minutes.
 
 ### Directions
+
 1. Mix water and sour cream in a small bowl.
 2. Combine flour, sugar and salt in the bowl of a food processor and whiz for 5 seconds to mix.
 3. Add butter to food processor and pulse until pea sized pieces of flour remain.
